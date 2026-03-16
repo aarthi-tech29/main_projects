@@ -1,0 +1,7 @@
+CustomerID,Name,Age,City,Email
+101,Arun,25,Chennai,arun@email.com
+102,Priya,,Coimbatore,priya@email.com
+103,Ravi,30,,ravi@email.com
+104,Meena,28,Madurai,
+105,Karthik,25,Chennai,karthik@email.com
+105,Karthik,25,Chennai,karthik@email.com
